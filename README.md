@@ -75,7 +75,9 @@ Os mesmos comandos podem ser enviados pelo monitor serial (115200 baud).
 Os movimentos seguem perfil polinomial cúbico (padrão) ou quíntico, limitado a 55 °/s e 140 °/s². O ciclo completo dura cerca de 13 s. Os pontos podem ser alterados pelo editor da interface web (as alterações ficam na RAM).
 
 
-https://github.com/user-attachments/assets/789815b0-7af4-45eb-9e4e-0a27a7328ce7
+
+https://github.com/user-attachments/assets/87004cb9-38fa-49c7-8e24-d7cc27c487c8
+
 
 
 ## Cinemática
